@@ -10,7 +10,7 @@
 
 # To ask user some info we can use input()
 
-# Default fata type of input is always string , you have to manually convert the data type of input statements
+# Default data type of input is always string , you have to manually convert the data type of input statements
 
 # ASSIGNMENTS
 # 1. Accept Numbers from a User
