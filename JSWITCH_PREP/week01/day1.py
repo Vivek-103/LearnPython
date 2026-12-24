@@ -1,5 +1,3 @@
-from functools import total_ordering
-
 
 product = "Wireless mouse"   # str
 quantity = 2                 # int
